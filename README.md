@@ -1,4 +1,4 @@
-# FlowTess (FT)
+<img src="assets/header.svg" width="800" alt="FlowTess — Аркадная головоломка для Android">
 
 [Русский](#русский) | [English](#english) | [Українська](#українська) | [Қазақша](#қазақша) | [Deutsch](#deutsch) | [简体中文](#简体中文)
 
